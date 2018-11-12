@@ -4,6 +4,7 @@ Organisations to contact:
 Functionality:  
 
 - THIS IS RAD!!!!    https://www.w3.org/WAI/design-develop/
+- https://www.w3.org/WAI/perspective-videos/
 - Swift but good list for functionality ideas https://www.apple.com/accessibility/
 
 
