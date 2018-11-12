@@ -7,12 +7,15 @@ Functionality:  
 
 - THIS IS RAD!!!!    https://www.w3.org/WAI/design-develop/
 - https://www.w3.org/WAI/perspective-videos/
+- https://facebook.github.io/react-native/docs/accessibility
+- https://code.fb.com/ios/making-react-native-apps-accessible/
 - Swift but good list for functionality ideas https://www.apple.com/accessibility/
 
 
 API’s to use:
 
 - https://citymapper.3scale.net/
+- https://docs.expo.io/versions/latest/sdk/speech
 - see if there is one for the accessibility requirements options https://tfl.gov.uk/plan-a-journey/
 
 
