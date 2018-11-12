@@ -11,6 +11,7 @@ Functionality:  
 API’s to use:
 
 - https://citymapper.3scale.net/
+- see if there is one for the accessibility requirements options https://tfl.gov.uk/plan-a-journey/
 
 
 General resources:
@@ -19,4 +20,4 @@ General resources:
 - https://www.inclusionlondon.org.uk/disability-in-london/useful-links/useful-links-for-disabled-londoners/
 - http://www.transportforall.org.uk/
 - http://www.bbc.co.uk/accessibility/best_practice/useful_links.shtml#general
-- Accessibility checker similar to linter perhaps? https://www.microsoft.com/en-us/microsoft-365/blog/2018/05/16/reimagine-accessibility-and-foster-inclusion-in-the-modern-workplace/
+- Accessibility checker similar to linter perhaps? https://www.microsoft.com/en-us/microsoft-365/blog/2018/05/16/reimagine-accessibility-and-foster-inclusion-in-the-modern-workplace
