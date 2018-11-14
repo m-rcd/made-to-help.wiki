@@ -5,4 +5,4 @@
 - [More Detox Tips](https://reactsharing.com/testing-react-native-jest-detox.html)
 - [Detox Video on Getting Started](https://medium.com/@bogomolnyelad/how-to-test-your-react-native-app-like-a-real-user-ecfc72e9b6bc)
 - [Using Detox with Expo](https://github.com/wix/Detox/blob/master/docs/Guide.Expo.md)
-- [Detox Getting Started] (https://github.com/wix/detox#getting-started)
+- [Detox Getting Started](https://github.com/wix/detox#getting-started)
