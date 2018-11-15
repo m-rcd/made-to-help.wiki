@@ -6,3 +6,7 @@
 - [Detox Video on Getting Started](https://medium.com/@bogomolnyelad/how-to-test-your-react-native-app-like-a-real-user-ecfc72e9b6bc)
 - [Using Detox with Expo](https://github.com/wix/Detox/blob/master/docs/Guide.Expo.md)
 - [Detox Getting Started](https://github.com/wix/detox#getting-started)
+- [Text input](https://www.tutorialspoint.com/react_native/react_native_text_input.htm)
+- [Display directions](https://github.com/bramus/react-native-maps-directions)
+- [React native guide](https://www.reactnative.guide/index.html)
+- [Yarn cheatsheet](https://yarnpkg.com/lang/en/docs/migrating-from-npm/)
