@@ -15,3 +15,7 @@
 In another terminal:
 
 `yarn feature-test`
+
+## How to check coverage
+
+`yarn coverage`
