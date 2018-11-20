@@ -1,3 +1,5 @@
+```javascript
+
 class Parent extends Component {
   this.updateOriginAndDestination = this.updateOriginAndDestination.bind(this)
   this.state = {
@@ -27,3 +29,4 @@ Directions
 
   onPress={this.props.updateOriginAndDestination(newOrigin, newDestination)}
 
+```
